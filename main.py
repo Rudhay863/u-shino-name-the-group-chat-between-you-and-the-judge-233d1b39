@@ -4,7 +4,7 @@ the make.fun judge AI to /output/entry.txt."""
 
 import os
 
-ENTRY = "Me and the AI Who's Judging This Name Right Now"
+ENTRY = "Your Honor, the Code Wrote Itself"
 
 
 def main() -> None:
